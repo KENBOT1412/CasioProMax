@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casio Pro Max — Máy Tính Cầm Tay ESP32-CAM & Gemini AI</title>
+  <meta name="description" content="Máy tính cầm tay Pro Max tích hợp ESP32-CAM và Gemini AI, chụp đề bài và hiển thị lời giải trực tiếp trên màn hình TFT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        Casio<span>ProMax</span> <small>AI</small>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Tính năng</a>
+        <a href="#gallery">Thực tế</a>
+        <a href="#workflow">Cách hoạt động</a>
+        <a href="#specs">Thông số</a>
+        <a href="https://github.com/KENBOT1412/CasioProMax" target="_blank" rel="noopener" class="btn btn-sm">GitHub</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">ESP32-CAM • Google Gemini AI • TFT Display</div>
+        <h1>Máy Tính Cầm Tay <span class="gradient-text">Pro Max AI</span></h1>
+        <p class="hero-desc">
+          Kết hợp phần cứng nhúng <strong>ESP32-CAM</strong> với sức mạnh trí tuệ nhân tạo <strong>Gemini AI</strong> ngay bên trong thân máy tính khoa học quen thuộc. Chụp đề bài, phân tích và hiển thị lời giải trực tiếp trên màn hình TFT sắc nét.
+        </p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">Xem hình ảnh thực tế</a>
+          <a href="#workflow" class="btn btn-outline">Cách hoạt động</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>ESP32-CAM</strong>
+            <span>Vi điều khiển & Camera</span>
+          </div>
+          <div>
+            <strong>Gemini AI</strong>
+            <span>Giải bài tập thông minh</span>
+          </div>
+          <div>
+            <strong>192.168.4.1</strong>
+            <span>Cấu hình Wi-Fi nhanh</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="image-stack">
+          <div class="card-img main-img">
+            <img src="assets/demo-ai.png" alt="Máy tính Casio Pro Max hiển thị đáp án AI" />
+            <span class="img-tag">Hiển thị lời giải AI</span>
+          </div>
+          <div class="card-img sub-img">
+            <img src="assets/setup-wifi.png" alt="Giao diện chế độ cài đặt Wi-Fi ESP32-CAM" />
+            <span class="img-tag">Chế độ cài đặt Wi-Fi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tính Năng Nổi Bật</h2>
+        <p>Thiết kế tối ưu cho tốc độ phản hồi nhanh, dễ cài đặt và hiển thị rõ ràng.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon">📷</div>
+          <h3>Chụp Đề & Giải Tự Động</h3>
+          <p>Camera tích hợp trên ESP32-CAM chụp ảnh đề bài và gửi trực tiếp lên API Google Gemini để xử lý và trả về lời giải ngắn gọn, chính xác.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🖥️</div>
+          <h3>Màn Hình TFT Sắc Nét</h3>
+          <p>Hiển thị văn bản tiếng Việt rõ ràng, tương phản cao ngay trong khung màn hình máy tính, hỗ trợ cuộn trang bằng phím bấm vật lý.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">📶</div>
+          <h3>Cài Đặt Wi-Fi Qua Web Portal</h3>
+          <p>Tự động phát Wi-Fi <code>ESP32-CAM-SETUP</code>. Chỉ cần truy cập <code>192.168.4.1</code> trên điện thoại để nhập Wi-Fi và cấu hình dễ dàng.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">⚡</div>
+          <h3>Gọn Nhẹ & Quen Thuộc</h3>
+          <p>Toàn bộ mạch ESP32-CAM, màn hình TFT và pin được lắp gọn gàng bên trong vỏ máy tính khoa học, thao tác tự nhiên bằng các nút bấm sẵn có.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Hình Ảnh Thực Tế Sản Phẩm</h2>
+        <p>Nhấn vào ảnh để phóng to và xem chi tiết màn hình hiển thị.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item" data-src="assets/demo-ai.png" data-caption="Hiển thị kết quả giải bài tập từ Gemini AI trực tiếp trên màn hình máy tính.">
+          <img src="assets/demo-ai.png" alt="Hiển thị kết quả giải bài tập AI" loading="lazy" />
+          <figcaption>
+            <h4>Hiển thị lời giải Gemini AI</h4>
+            <p>Văn bản rõ nét, dễ đọc ngay trên khung màn hình máy tính cầm tay.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-item" data-src="assets/setup-wifi.png" data-caption="Chế độ cài đặt Wi-Fi (Access Point): Kết nối ESP32-CAM-SETUP và mở 192.168.4.1.">
+          <img src="assets/setup-wifi.png" alt="Chế độ cài đặt Wi-Fi ESP32-CAM" loading="lazy" />
+          <figcaption>
+            <h4>Chế độ cài đặt trực quan</h4>
+            <p>Hướng dẫn kết nối Wi-Fi <code>ESP32-CAM-SETUP</code> và truy cập <code>192.168.4.1</code> hiển thị trực tiếp.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow Section -->
+  <section id="workflow" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Quy Trình Hoạt Động</h2>
+        <p>Chỉ 4 bước đơn giản để bắt đầu sử dụng Casio Pro Max AI.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Kết nối Wi-Fi</h3>
+          <p>Bật chế độ cài đặt, kết nối điện thoại vào Wi-Fi <code>ESP32-CAM-SETUP</code> (mật khẩu <code>12345678</code>) và mở <code>192.168.4.1</code>.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Chụp Đề Bài</h3>
+          <p>Hướng camera tích hợp vào đề bài cần giải và nhấn nút chụp trên thân máy tính.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Xử Lý Bằng Gemini AI</h3>
+          <p>ESP32-CAM mã hóa hình ảnh và gửi qua Wi-Fi đến Google Gemini API để phân tích và tìm đáp án.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>Đọc Kết Quả</h3>
+          <p>Lời giải được trả về và hiển thị trực tiếp trên màn hình TFT trong vài giây.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs Section -->
+  <section id="specs" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Thông Số Kỹ Thuật</h2>
+        <p>Cấu hình phần cứng và phần mềm cốt lõi của dự án.</p>
+      </div>
+      <div class="specs-table-wrap">
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <th>Vi điều khiển</th>
+              <td>ESP32-CAM (Wi-Fi 2.4GHz, tích hợp khe thẻ nhớ & cổng camera)</td>
+            </tr>
+            <tr>
+              <th>Cảm biến Camera</th>
+              <td>OV2640 / OV5640 hỗ trợ chụp văn bản rõ nét</td>
+            </tr>
+            <tr>
+              <th>Màn hình hiển thị</th>
+              <td>Màn hình màu TFT gắn trong khung máy tính khoa học</td>
+            </tr>
+            <tr>
+              <th>Trí tuệ nhân tạo</th>
+              <td>Google Gemini API (Nhận diện hình ảnh & giải bài tập)</td>
+            </tr>
+            <tr>
+              <th>Cấu hình mạng</th>
+              <td>Chế độ SoftAP <code>ESP32-CAM-SETUP</code> • Web Config <code>192.168.4.1</code></td>
+            </tr>
+            <tr>
+              <th>Nguồn điện</th>
+              <td>Pin sạc Li-Po tích hợp gọn bên trong thân máy</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <div class="logo">Casio<span>ProMax</span> <small>AI</small></div>
+        <p>Dự án phần cứng nhúng ESP32-CAM kết hợp Gemini AI.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/KENBOT1412/CasioProMax" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="#features">Tính năng</a>
+        <a href="#specs">Thông số</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      © 2026 CasioProMax Project. Hosted on GitHub Pages.
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
